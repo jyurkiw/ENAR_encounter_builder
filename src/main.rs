@@ -1,3 +1,7 @@
+// A GUI program: Windows opens no console window for it. Debug builds keep the
+// console, to show panics.
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+
 mod config;
 mod config_modal;
 mod description;
